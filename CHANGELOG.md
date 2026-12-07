@@ -1,23 +1,16 @@
-# Changelog
+FerrySystems24k changelog  
 
-All notable changes to FerrySystems24k.
+0.2.0 (2026-12-07)  
+Use FerrySystems24k on your phone, tablet or in a browser, through BusTie-Link, installed by the setup.  
+The sounds now come from BusTie-Link. The setup removes the old sound helper and keeps your installation.  
+Updates are checked by BusTie-Link and installed only when you click.  
+The Configuration page is now called Settings.  
+Support card in the EFB with a QR code to scan with your phone.  
+Own icon in Windows Installed apps and on the setup file.  
+Smaller download, the content no longer slides under the tablet's bottom bar.  
+Comes with BusTie-Link 1.1.4.
 
-## [0.2.0] - Unreleased
-### Added
-- FerrySystems24k on your phone, tablet or in a browser through BusTie-Link (scan the QR code in its window). The EFB and the phone always show the same.
-- Support card with a QR code in the EFB (the sim's tablet cannot open web pages).
-### Changed
-- Sounds are played by BusTie-Link. The setup removes the old sound helper and its autostart.
-- Updates are checked by BusTie-Link (off until you switch it on, installed only when you click).
-- The Configuration page is now called Settings.
-- One setup for the app and BusTie-Link.
-
-## [0.1.0] - 2026-12-06
-### Added
-- First beta: cabin ferry tanks (Drum 25, Drum 33, Cushion 37, Ferry 100, jerry cans), loadouts and a seat map.
-- Weight, CG and range estimate; overweight warning.
-- Electric transfer pump with guard, valves per tank, LEFT / BOTH / RIGHT delivery; hand pump; pouring jerry cans on the ground.
-- Realism options, pump failures, needle or exact gauges, fuel service rules (Strict, Ramp, Off).
-- Supported aircraft: Asobo Cessna 172; Black Square Baron, Bonanza, Grand Duke, Turbine Duke, Commander 114, Caravan (all variants).
-- Ground power (GPU) for the Commander 114.
-- Sounds through a small Windows sound helper; installer with uninstall.
+0.1.0 (2026-12-06)  
+First beta: cabin ferry tanks (drums, cushion tank, Ferry 100, jerry cans) on the seats, weight, CG and range.  
+Electric transfer pump with guard and valves, hand pump, pouring jerry cans on the ground.  
+Ground power (GPU) for the Commander 114, sounds through a small sound helper, setup with uninstall.
