@@ -1,5 +1,8 @@
 FerrySystems24k changelog  
 
+0.2.1 (2026-12-08)  
+Comes with BusTie-Link 1.2.2.
+
 0.2.0 (2026-12-07)  
 Use FerrySystems24k on your phone, tablet or in a browser, through BusTie-Link, installed by the setup.  
 The sounds now come from BusTie-Link. The setup removes the old sound helper and keeps your installation.  
