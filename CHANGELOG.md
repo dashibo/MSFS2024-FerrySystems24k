@@ -1,5 +1,10 @@
 FerrySystems24k changelog  
 
+0.2.3 (2026-12-10)  
+With Diagnostic log on, the log files go into the folder logs inside the FerrySystems24k package. Errors always go there.  
+On your phone, tablet or in a browser, FerrySystems24k opens the page you last had open when you come back from another app.  
+Comes with BusTie-Link 1.2.8.  
+
 0.2.2 (2026-12-10)  
 No automatic logging any more: FerrySystems24k records only errors on its own.  
 New switch Diagnostic log in Settings - Info (off by default) to record everything when you look for a problem.  
