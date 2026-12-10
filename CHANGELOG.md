@@ -1,5 +1,11 @@
 FerrySystems24k changelog  
 
+0.2.2 (2026-12-10)  
+No automatic logging any more: FerrySystems24k records only errors on its own.  
+New switch Diagnostic log in Settings - Info (off by default) to record everything when you look for a problem.  
+The test buttons (Debug) are gone from Settings.  
+Comes with BusTie-Link 1.2.7.  
+
 0.2.1 (2026-12-08)  
 Comes with BusTie-Link 1.2.2.
 
