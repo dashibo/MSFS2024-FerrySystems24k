@@ -1,5 +1,11 @@
 FerrySystems24k changelog  
 
+0.2.4 (2026-12-10)  
+New look: the same calm colours, font and buttons as the other kobiwaldi EFB apps, the pages as tabs in one head line.  
+BusTie-Link (and on your phone the sim) shown as a dot in the head: green when connected, red when not.  
+A box on top of the page tells you when BusTie-Link or the sim is missing and what to start.  
+Comes with BusTie-Link 1.2.10.  
+
 0.2.3 (2026-12-10)  
 With Diagnostic log on, the log files go into the folder logs inside the FerrySystems24k package. Errors always go there.  
 On your phone, tablet or in a browser, FerrySystems24k opens the page you last had open when you come back from another app.  
