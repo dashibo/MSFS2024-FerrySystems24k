@@ -1,5 +1,10 @@
 FerrySystems24k changelog  
 
+0.2.5 (2026-12-11)  
+Update notice: when a new version is out, a banner on top (close it with x), a small bell on SETTINGS and an update card at the end of SETTINGS.  
+What is new opens the release page - in the sim through BusTie-Link in your Windows browser.  
+Includes BusTie-Link 1.2.12.  
+
 0.2.4 (2026-12-10)  
 New look: the same calm colours, font and buttons as the other kobiwaldi EFB apps, the pages as tabs in one head line.  
 BusTie-Link (and on your phone the sim) shown as a dot in the head: green when connected, red when not.  
