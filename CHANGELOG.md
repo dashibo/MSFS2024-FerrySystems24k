@@ -1,5 +1,12 @@
 FerrySystems24k changelog  
 
+0.2.6 (2026-12-11)  
+New on GROUND for the Black Square aircraft: a picture of the whole aircraft in its paint, seen from above with the cabin cut open. The places are numbered, with a card for each below.  
+Black Square TBM 850 supported.  
+Ground power for all Black Square aircraft: the GPU card plugs in their own ground power cart, with the generator sound and the switch click.  
+The Bonanza N5172C is no longer taken for a Cessna 172.  
+Includes BusTie-Link 1.2.13.  
+
 0.2.5 (2026-12-11)  
 Update notice: when a new version is out, a banner on top (close it with x), a small bell on SETTINGS and an update card at the end of SETTINGS.  
 What is new opens the release page - in the sim through BusTie-Link in your Windows browser.  

@@ -6,15 +6,16 @@ FerrySystems24k is a free app for the EFB tablet in Microsoft Flight Simulator 2
 
 ## What it does
 - Puts drums, a cushion tank, a Ferry 100 tank or jerry cans on the passenger seats and in the baggage area.
+- For the Black Square aircraft: a picture of the aircraft with the cabin cut open shows each place.
 - Shows weight, CG and range before you go.
 - Moves the fuel into the wings with an electric transfer pump, or with a hand pump as a backup.
-- Ground power (GPU) for the Commander 114, and sounds for fueling, the pump and the switches.
+- Ground power (GPU): its own for the Commander 114, the aircraft's own ground power cart for the other Black Square aircraft. Sounds for fueling, the pump and the switches.
 - Works with the tablet closed. You can also use it on your phone, tablet or in a browser.
 
 ## What you need
 - Microsoft Flight Simulator 2024 (Microsoft Store or Steam)
 - Windows 10 or 11
-- A supported aircraft: Asobo Cessna 172, or the Black Square Baron, Bonanza, Grand Duke, Turbine Duke, Commander 114 or Caravan
+- A supported aircraft: Asobo Cessna 172, or the Black Square Baron, Bonanza, Grand Duke, Turbine Duke, Commander 114, Caravan or TBM 850
 
 ## Install
 1. Close the sim.
