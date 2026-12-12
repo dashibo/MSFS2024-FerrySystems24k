@@ -1,5 +1,14 @@
 FerrySystems24k changelog  
 
+0.2.7 (2026-12-12)  
+Cabin map: the whole aircraft is always shown, smaller, and a place with a tank shows the tank's symbol instead of its number.  
+Pick a tank and the places it fits glow green; a Ferry 100 shows where it would lie across a seat pair - tap there to place it.  
+Instant loading: a new button fills all waiting tanks at once.  
+FLIGHT: the tank gauges wrap to the next row instead of being cut off in the sim's tablet.  
+A maintenance app on BusTie-Link can now take over the failures of the ferry system (pump, filter, leaks, stuck valves, gauges); the tablet then says so in Settings and shows the reason.  
+Less work for the sim: the module sends its state only when something changed, lighter animations.  
+Includes BusTie-Link 1.2.16.  
+
 0.2.6 (2026-12-11)  
 New on GROUND for the Black Square aircraft: a picture of the whole aircraft in its paint, seen from above with the cabin cut open. The places are numbered, with a card for each below.  
 Black Square TBM 850 supported.  
